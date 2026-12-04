@@ -10,8 +10,9 @@
     "url": "https://github.com/radius-project/website.git"
   },
   "devDependencies": {
-    "hugo-extended": "0.170.0",
-    "rimraf": "^6.1.4"
+    "hugo-extended": "0.170.1",
+    "rimraf": "^6.1.4",
+    "sass-embedded": "1.108.2"
   },
   "overrides": {
     "hugo-extended": {

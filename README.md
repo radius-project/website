@@ -17,7 +17,7 @@ This repository contains the source code for the Radius website, available at <h
    cd website
    ```
 
-1. Install npm packages (this also installs the pinned Hugo extended binary)
+1. Install npm packages (this also installs Hugo and Dart Sass)
 
    ```bash
    npm ci
